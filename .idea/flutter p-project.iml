@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<module type="JAVA_MODULE" version="4">
+  <component name="NewModuleRootManager" inherit-compiler-output="true">
+    <exclude-output />
+    <content url="file://$MODULE_DIR$">
+      <excludeFolder url="file://$MODULE_DIR$/Level 1 Layout Master/.dart_tool" />
+      <excludeFolder url="file://$MODULE_DIR$/Level 1 Layout Master/.pub" />
+      <excludeFolder url="file://$MODULE_DIR$/Level 1 Layout Master/build" />
+      <excludeFolder url="file://$MODULE_DIR$/Level 2MultiScreenExplorer/.dart_tool" />
+      <excludeFolder url="file://$MODULE_DIR$/Level 2MultiScreenExplorer/.pub" />
+      <excludeFolder url="file://$MODULE_DIR$/Level 2MultiScreenExplorer/build" />
+      <excludeFolder url="file://$MODULE_DIR$/lavel0/.dart_tool" />
+      <excludeFolder url="file://$MODULE_DIR$/lavel0/.pub" />
+      <excludeFolder url="file://$MODULE_DIR$/lavel0/build" />
+      <excludeFolder url="file://$MODULE_DIR$/lavel0/flutter_application_1/.dart_tool" />
+      <excludeFolder url="file://$MODULE_DIR$/lavel0/flutter_application_1/.pub" />
+      <excludeFolder url="file://$MODULE_DIR$/lavel0/flutter_application_1/build" />
+      <excludeFolder url="file://$MODULE_DIR$/stylish_counter_app/.dart_tool" />
+      <excludeFolder url="file://$MODULE_DIR$/stylish_counter_app/.pub" />
+      <excludeFolder url="file://$MODULE_DIR$/stylish_counter_app/build" />
+    </content>
+    <orderEntry type="inheritedJdk" />
+    <orderEntry type="sourceFolder" forTests="false" />
+  </component>
+</module>
