@@ -79,13 +79,9 @@ class LayoutMaster extends StatelessWidget {
                 ),
               ),
             ),
-
-
-
-
-
           ],
-        ) ),
+        )
+        ),
       ),
     );
   }
